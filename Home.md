@@ -24,11 +24,11 @@ If re-running the analysis, you can skip the hmmscan step by specifying the name
 
 -o [directory] directory you would like the results to go in
 
--ol [filename] (optional) ortholog list 
+-ol \[filename] (optional) ortholog list 
 
--pa1 [filename] (optional) hmmscan results for genome 1
+-pa1 \[filename] (optional) hmmscan results for genome 1
 
--pa2 [filename] (optional) hmmscan results for genome 2
+-pa2 \[filename] (optional) hmmscan results for genome 2
 
 -hp [directory] directory where HMMER3 has been installed (e.g. /usr/local/bin/)
 

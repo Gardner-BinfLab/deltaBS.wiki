@@ -8,7 +8,11 @@ To run, you need to have HMMER3 installed (http://hmmer.janelia.org/). You also 
 
 Once you have installed the Pfam HMMs, name the file deltaBS.hmmlib. hmmpress must be used once to prepare the HMM database for use.
 
-To test: ./src/deltaBS.pl -e1 data/tests/esxmtb.embl -e2 data/tests/esxsmeg.embl --verbose -o /tmp -hp /usr/local/bin/ -hd ../delta-bitscore/ -t /tmp
+This Github repository has some test data included so you can run a test analysis.
+
+## To test: 
+
+./src/deltaBS.pl -e1 data/tests/esxmtb.embl -e2 data/tests/esxsmeg.embl --verbose -o /tmp -hp /usr/local/bin/ -hd ../delta-bitscore/ -t /tmp
 
 ./src/deltaBS.pl -e1 data/tests/FQ312003.embl -e2 data/tests/AE014613.embl --verbose --dirty -o /tmp -hp /usr/local/bin/ -hd ../delta-bitscore/ -t /tmp
 
@@ -16,7 +20,7 @@ If re-running the analysis, you can skip the hmmscan step by specifying the name
 
 ./src/deltaBS.pl -e1 data/tests/FQ312003.embl -e2 data/tests/AE014613.embl --verbose --dirty -o data/tests/salmonella -hp /usr/local/bin -hd ../delta-bitscore -t data/tests/salmonella -pa1 data/tests/FQ312003.embl-pfam_hmmscan1.tbl -pa2 data/tests/AE014613.embl-pfam_hmmscan1.tbl
 
-# Options
+## Options
 
 -e1 [filename] your first query EMBL genome file
 

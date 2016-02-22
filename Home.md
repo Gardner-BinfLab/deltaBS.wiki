@@ -14,7 +14,7 @@ Once you have installed the Pfam HMMs, name the file deltaBS.hmmlib. hmmpress mu
 
 This Github repository has some test data included so you can run a test analysis.
 
-## To test: 
+## To test 
 
     ./src/deltaBS.pl -e1 data/tests/esxmtb.embl -e2 data/tests/esxsmeg.embl 
         --verbose -o /tmp -hp /usr/local/bin/ -hd [path to deltaBS.hmmlib] -t /tmp

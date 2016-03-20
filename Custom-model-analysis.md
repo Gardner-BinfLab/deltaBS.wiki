@@ -24,7 +24,7 @@ Both proteomes are then searched against these custom HMM databases using hmmsea
     hmmpress models.hmm
 
     # run hmmsearch on query proteomes
-    hmmsearch --tblout [query name].search models.hmm [proteome file name]
+    hmmsearch --tblout [query name].search models.hmm [proteome]
 
     # collate scores from hmmsearch results
     ./parsecustomscores.pl [ortholog list] [directory with hmmsearch results in it]

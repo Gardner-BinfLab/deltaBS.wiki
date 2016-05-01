@@ -6,28 +6,10 @@ For each protein in the query proteome, we search it against Uniref90 to find po
 
 Both proteomes are then searched against these custom HMM databases using hmmsearch. Scores for matches of proteins to the appropriate model are then extracted. Any ortholog pairs that have not been scored by custom models are then searched against domain models in Pfam in a classic Pfam-based workflow. 
 
-## Workflow
+## Testing
 
-    # run query proteome against Uniref90 to find similar sequences
-    ./runjackhmmer.pl [Uniref directory] [proteome]
+Run:
 
-    # filter hits for each sequence to remove any that are less than 40% identical
-    ./runpercentID.pl
+      ./buildCustomModels.pl -d ../data -v -t 
 
-    # align filtered hits
-    ./runmafft.pl
-
-    # build HMMs from aligned sequences
-    ./runhmmbuild.pl
-    # collate all models into one hmm file than prepare this file for use
-    cat *.hmm > models.hmm
-    hmmpress models.hmm
-
-    # run hmmsearch on query proteomes
-    hmmsearch --tblout [query name].search models.hmm [proteome]
-
-    # collate scores from hmmsearch results
-    ./parsecustomscores.pl [ortholog list] [directory with hmmsearch results in it]
-
-    # run DBS using Pfam models on the remainder of sequences that didn't have a custom model
-    ./deltaBS_fasta.pl -f1 [reference proteome] -f2 [comparator proteome] -ol no_cust_score.txt -o [output directory] -hp [path to where hmmer pakage is kept] -hd [Pfam model directory] -t /tmp
+to test the custom model building script on some sequences retrieved form Uniref90

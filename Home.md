@@ -16,12 +16,12 @@ This Github repository has some test data included so you can run a test analysi
 
 ## To test 
 
-    ./src/deltaBS.pl -f fasta -f1 data/tests/esxmtb.embl -f2 data/tests/esxsmeg.embl 
+    ./src/deltaBS.pl -f embl -f1 data/tests/esxmtb.embl -f2 data/tests/esxsmeg.embl 
         --verbose -o /tmp -hp /usr/local/bin/ -hd [path to deltaBS.hmmlib] -t /tmp
 
 If re-running the analysis, you can skip the hmmscan step by specifying the names of the files that were created in the first run. These follow the format [sequence filename]-pfam_hmmscan1.tbl: 
 
-    ./src/deltaBS.pl -e1 data/tests/FQ312003.embl -e2 data/tests/AE014613.embl 
+    ./src/deltaBS.pl -f embl -f1 data/tests/FQ312003.embl -f2 data/tests/AE014613.embl 
         --verbose --dirty -o data/tests/salmonella -hp /usr/local/bin -hd 
         [path to deltaBS.hmmlib] -t data/tests/salmonella 
         -pa1 data/tests/FQ312003.embl-pfam_hmmscan1.tbl 
@@ -29,9 +29,11 @@ If re-running the analysis, you can skip the hmmscan step by specifying the name
 
 ## Options
 
--e1 [filename] your first query EMBL genome file
+-f \[embl, genbank, fasta] file format for reference/query files
 
--e2 [filename] your second query EMBL genome file
+-f1 [filename] your reference genome/proteome file
+
+-f2 [filename] your query genome/proteome file
 
 -o [directory] directory you would like the results to go in
 

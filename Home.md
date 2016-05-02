@@ -16,7 +16,7 @@ This Github repository has some test data included so you can run a test analysi
 
 ## To test 
 
-    ./src/deltaBS.pl -e1 data/tests/esxmtb.embl -e2 data/tests/esxsmeg.embl 
+    ./src/deltaBS.pl -f fasta -f1 data/tests/esxmtb.embl -f2 data/tests/esxsmeg.embl 
         --verbose -o /tmp -hp /usr/local/bin/ -hd [path to deltaBS.hmmlib] -t /tmp
 
 If re-running the analysis, you can skip the hmmscan step by specifying the names of the files that were created in the first run. These follow the format [sequence filename]-pfam_hmmscan1.tbl: 

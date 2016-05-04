@@ -13,3 +13,7 @@ Run:
       ./buildCustomModels.pl -d ../data -v -t 
 
 to test the custom model building script on some sequences retrieved form Uniref90
+
+## Note
+
+This custom model building workflow is slightly different to that in our methods manuscript - instead of creating a file of filtered sequences after sequence ID filtering and re-aligning them using mafft, sequences are taken directly from the jackhmmer alignment and printed to a new, gap-free alignment, making the workflow faster

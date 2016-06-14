@@ -4,7 +4,7 @@ Welcome to the deltaBS wiki!
 
 Download the source code, then follow the instructions below to get started:
 
-To run, you need to have HMMER3 installed (http://hmmer.janelia.org/), and you need BioPerl (http://www.bioperl.org/wiki/Installing_BioPerl). 
+To run, you need to have HMMER3 installed (http://hmmer.janelia.org/), and you need BioPerl (http://bioperl.org/INSTALL.html). 
 
 You also need to download the Pfam HMM collection from ftp://ftp.ebi.ac.uk/pub/databases/Pfam/current_release (we use Pfam-A.hmm). When running deltaBS, the option -hd specifies the directory that HMMER3 has been installed in and -hp specifies the directory that the Pfam HMMs have been dowloaded to.
 

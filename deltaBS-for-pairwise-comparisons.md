@@ -7,7 +7,7 @@ When running deltaBS, the option -hp specifies the path to HMMER3, and -hd speci
 ## To test 
 
     ./src/deltaBS.pl -f embl -f1 data/tests/FQ312003.embl -f2 data/tests/AE014613.embl 
-        --verbose -o /tmp -hp /usr/local/bin/ -hd [path to deltaBS.hmmlib] -t /tmp
+        --verbose -o /tmp -hp /usr/local/bin/ -hd <hmm_file.hmm> -t /tmp
 
 If re-running the analysis, you can skip the hmmscan step by specifying the names of the files that were created in the first run. These follow the format [sequence filename]-pfam_hmmscan1.tbl: 
 

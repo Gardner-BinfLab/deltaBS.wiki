@@ -12,3 +12,4 @@ Once you have downloaded the HMMs, store them all in a single concatenated file.
 
     `hmmpress <hmm_file.hmm>`
 
+Next, proceed to the instructions for either running the analysis on a [population](https://github.com/Gardner-BinfLab/deltaBS/wiki/deltaBS-across-a-population-of-bacteria) or for [pairwise comparisons](https://github.com/Gardner-BinfLab/deltaBS/wiki/deltaBS-for-pairwise-comparisons). 

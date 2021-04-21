@@ -12,4 +12,4 @@ Then parse the results:
 `./parse_bitscores.pl gene_presence_absence.csv search
 `
 
-This will give you a tab-delimited file of bitscores for analysis. You can use this as direct input for a machine learning algorithm.
+This will give you a tab-delimited file of bitscores for analysis. You can use this as direct input for a machine learning algorithm. The script also prints a file indicating the HMM that was used to score each orthologous group, in case you need to check that the model is comparing the orthologous group to an appropriate set of sequences. 

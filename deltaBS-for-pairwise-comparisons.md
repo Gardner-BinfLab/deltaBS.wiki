@@ -1,5 +1,7 @@
 There is a script to run pairwise comparisons of EMBL formatted assembly annotations. This Github repository has some test data included so you can run a test analysis.
 
+When running deltaBS, the option -hp specifies the path to HMMER3, and -hd specifies the directory that the Pfam HMMs have been downloaded to. 
+
 ## To test 
 
     ./src/deltaBS.pl -f embl -f1 data/tests/FQ312003.embl -f2 data/tests/AE014613.embl 

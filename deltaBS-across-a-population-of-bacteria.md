@@ -13,3 +13,8 @@ Then parse the results:
 `
 
 This will give you a tab-delimited file of bitscores for analysis. You can use this as direct input for a machine learning algorithm. The script also prints a file indicating the HMM that was used to score each orthologous group, in case you need to check that the model is comparing the orthologous group to an appropriate set of sequences. 
+
+The signal you will be looking for in this file is a gene that has a change in distribution of scores associated with a change in lifestyle:
+
+![deltaBS table](https://drive.google.com/uc?export=view&id=1QveUkwROdxW5QsoZFnf3YMf0vU5XOErj) 
+
